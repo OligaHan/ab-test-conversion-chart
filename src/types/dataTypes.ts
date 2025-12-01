@@ -4,14 +4,11 @@ type VariationType = {
 }
 
 type RawDayRowType = {
-    date: string;
-    visits: {
-        [key: string]: number;
-    };
-    conversions: {
-        [key: string]: number;
-    };
-}
+  date: string;
+  visits: { [key: string]: number | undefined };
+  conversions: { [key: string]: number | undefined };
+};
+
 
 type DateType = {
     variations: VariationType[];

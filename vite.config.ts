@@ -10,4 +10,5 @@ export default defineConfig({
       },
     }),
   ],
+  base: '/ab-test-conversion-chart/',
 })
